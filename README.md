@@ -1,6 +1,6 @@
 # Hola, soy Luis Miguel 👋
 
-Estudiante de 1.º de Desarrollo de Aplicaciones Multiplataforma (DAM) en Córdoba, España. Vengo del mundo del Derecho y me he pasado a la programación porque es lo que de verdad me apasiona. Estoy aprendiendo Java y construyo proyectos propios para aprender haciendo. Mi objetivo es trabajar como desarrollador en remoto.
+Estudiante de 1.º de Desarrollo de Aplicaciones Multiplataforma (DAM) en Córdoba, España. Vengo del mundo del Derecho y me he pasado a la programación porque es lo que de verdad me apasiona. Estoy aprendiendo Java y construyo proyectos propios para aprender haciendo.
 
 ## Proyectos
 
@@ -16,6 +16,10 @@ Puente para usar herramientas de servidores MCP con la API Converse de Amazon Be
 
 Java · IntelliJ IDEA · Eclipse · Git
 
+## Idiomas
+
+Español nativo · Inglés C1
+
 ## Contacto
 
-Email: lmcastel.devcaos@gmail.com · Inglés: C1
+Email: lmcastel.devcaos@gmail.com
