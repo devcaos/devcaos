@@ -14,7 +14,7 @@ Puente para usar herramientas de servidores MCP con la API Converse de Amazon Be
 
 ## Herramientas
 
-Java · TypeScript · IntelliJ IDEA · Eclipse · Git
+Java · IntelliJ IDEA · Eclipse · Git
 
 ## Contacto
 
