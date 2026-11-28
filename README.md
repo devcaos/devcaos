@@ -2,7 +2,7 @@
 
 **1st-year Multiplatform App Development (DAM) student in Córdoba, Spain · TypeScript, Java and AWS · Looking for internships and junior opportunities, remote included**
 
-Portfolio: [devcaos.github.io](https://devcaos.github.io)
+Portfolio: [devcaos.github.io/en](https://devcaos.github.io/en/)
 
 I come from a Law background and switched to programming because it is what I really enjoy. I build projects with AI agents, and I care about understanding the code they write. Every project below has documentation and, where it makes sense, a live demo.
 
